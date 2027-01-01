@@ -293,13 +293,13 @@ window.importJson = input => { const f = input.files[0]; if (!f) return; const r
   r.readAsText(f); };
 window.resetAll = () => { if (confirm("Shob data reset kore default e jabe. Sure?")) { db = seed(); save(); go("home"); toast("Reset done."); } };
 
-$("#unlockBtn").onclick = async () => { if (await hashPin($("#pinInput").value.trim()) === db.pinHash) { $("#lockScreen").classList.remove("on"); toast("Welcome back, Nasir."); } else toast("PIN bhul, abar try koro."); };
+$("#unlockBtn").onclick = async () => { if (await hashPin($("#pinInput").value.trim()) === db.pinHash) { $("#lockScreen").classList.remove("on"); toast("Welcome back, Omar Makki."); } else toast("PIN bhul, abar try koro."); };
 $("#pinInput").addEventListener("keydown", e => { if (e.key === "Enter") $("#unlockBtn").click(); });
 $("#newChatBtn").onclick = () => { go("home"); setTimeout(() => $("#homePrompt") && $("#homePrompt").focus(), 50); };
 $("#globalSearch").addEventListener("input", () => { if (view === "home" || view === "prompts") go(view); });
 (function init() {
   const h = new Date().getHours();
-  $("#greeting").textContent = (h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening") + ", Nasir";
+  $("#greeting").textContent = (h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening") + ", Omar Makki";
   go("home");
   if (db.pinHash) lockNow();
 })();
