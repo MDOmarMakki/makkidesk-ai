@@ -29,7 +29,7 @@ A PWA needs HTTPS in production. Localhost works for testing on the same machine
 - `sw.js`: service worker, caches the app shell and AI icons for offline use.
 - `mobile.css`: bottom navigation, safe area padding, 44px touch targets, 16px inputs so iOS does not zoom.
 - `pwa.js`: service worker registration, install prompt, bottom navigation wired to the app views.
-- `index.html`, `app.js`, `styles.css`: the same MakkiDesk UI as web and desktop, Apple style, light gradient burgundy, official AI icons.
+- `index.html`, `app.js`, `styles.css`: the same MakkiDesk UI as web and desktop, Apple style, navy and gold, official AI icons.
 - `assets/`: brand icon set and official AI icons, saved locally, no hotlink.
 
 ## Privacy

@@ -10,7 +10,7 @@ Companion extension for [MakkiDesk AI](https://github.com/MDOmarMakki/makkidesk-
 - Prompt is copied to clipboard and the selected AI opens in a new tab, just paste and go
 - Side panel for a bigger workspace, Alt+Shift+M
 - Right click selected text, Send selection to MakkiDesk AI
-- Apple style UI, light gradient burgundy, final MakkiDesk icon
+- Apple style UI, navy and gold, final MakkiDesk icon
 - Privacy first: no host permissions, no tracking, no password saving. Storage permission only, for your router settings
 
 ## Install, load unpacked

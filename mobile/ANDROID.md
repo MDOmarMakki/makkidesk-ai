@@ -15,7 +15,7 @@ Planned Android settings:
 - App name: MakkiDesk AI
 - Package: `com.omarmakki.makkidesk`
 - Min SDK: 24 (Android 7.0), target SDK: latest stable at build time
-- Icon: `assets/brand/icon-512.png`, adaptive icon with burgundy background `#6d0f2b`
+- Icon: `assets/brand/icon-512.png`, adaptive icon with navy background `#102a4c`
 - Permissions: internet only. No contacts, no storage, no location.
 - Isolated sessions: one webview data directory per AI account, same model as desktop `open_account`. Android WebView profile isolation must be verified on a real device before release, because provider sign-in behaviour differs from desktop.
 - PIN lock and local storage carry over from the web UI. Passwords are never read or stored, sign-in happens on the provider page.

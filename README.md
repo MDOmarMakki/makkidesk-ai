@@ -33,7 +33,7 @@ Free and open source. Runs locally in your browser today, with a Tauri desktop a
 - **🗂️ Projects:** keep project notes and status next to your AI work.
 - **🔒 PIN Lock:** optional local PIN so your desk stays yours.
 - **💾 Backup:** export and import everything as one JSON file.
-- **🎨 Apple style UI:** light gradient burgundy design, frosted glass cards, official AI icons, clean and calm.
+- **🎨 Apple style UI:** navy and gold design, frosted glass cards, official AI icons, clean and calm.
 
 ## 📸 Screenshots
 

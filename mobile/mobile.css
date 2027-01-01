@@ -1,13 +1,13 @@
 /* MakkiDesk AI mobile PWA layer: bottom nav, touch targets, safe areas */
 :root{--safe-b:env(safe-area-inset-bottom,0px)}
 body{padding-bottom:calc(72px + var(--safe-b))}
-.bottom-nav{position:fixed;left:10px;right:10px;bottom:calc(10px + var(--safe-b));z-index:60;display:flex;gap:4px;padding:8px;border-radius:22px;background:rgba(255,255,255,.86);backdrop-filter:blur(18px);box-shadow:0 14px 36px rgba(109,15,43,.22);border:1px solid rgba(109,15,43,.12);overflow-x:auto;scrollbar-width:none}
+.bottom-nav{position:fixed;left:10px;right:10px;bottom:calc(10px + var(--safe-b));z-index:60;display:flex;gap:4px;padding:8px;border-radius:22px;background:rgba(255,255,255,.86);backdrop-filter:blur(18px);box-shadow:0 14px 36px rgba(16,42,76,.22);border:1px solid rgba(16,42,76,.12);overflow-x:auto;scrollbar-width:none}
 .bottom-nav::-webkit-scrollbar{display:none}
-.bottom-nav button{flex:1 0 auto;min-width:62px;min-height:48px;border:0;border-radius:16px;background:transparent;color:#5b2333;font:600 11px system-ui;cursor:pointer;padding:6px 4px}
-.bottom-nav button.active{background:linear-gradient(135deg,#8a1236,#6d0f2b);color:#fff}
-.install-bar{position:fixed;left:14px;right:14px;bottom:calc(92px + var(--safe-b));z-index:61;display:none;align-items:center;gap:10px;padding:12px 14px;border-radius:18px;background:#6d0f2b;color:#fff;box-shadow:0 14px 32px rgba(109,15,43,.35);font:600 13px system-ui}
+.bottom-nav button{flex:1 0 auto;min-width:62px;min-height:48px;border:0;border-radius:16px;background:transparent;color:#33475f;font:600 11px system-ui;cursor:pointer;padding:6px 4px}
+.bottom-nav button.active{background:linear-gradient(135deg,#17365f,#102a4c);color:#fff}
+.install-bar{position:fixed;left:14px;right:14px;bottom:calc(92px + var(--safe-b));z-index:61;display:none;align-items:center;gap:10px;padding:12px 14px;border-radius:18px;background:#102a4c;color:#fff;box-shadow:0 14px 32px rgba(16,42,76,.35);font:600 13px system-ui}
 .install-bar.show{display:flex}
-.install-bar button{margin-left:auto;border:0;border-radius:12px;padding:9px 14px;background:#fff;color:#6d0f2b;font-weight:800;cursor:pointer}
+.install-bar button{margin-left:auto;border:0;border-radius:12px;padding:9px 14px;background:#fff;color:#102a4c;font-weight:800;cursor:pointer}
 @media(max-width:900px){
   .main{padding:18px 14px 10px!important}
   .topbar h1{font-size:26px!important}

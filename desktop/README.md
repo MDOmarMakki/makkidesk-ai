@@ -6,7 +6,7 @@ Status: scaffold ready, installer not built yet. The build machine used for this
 
 ## What is real now
 
-- `frontend/` reuses the exact MakkiDesk web UI: Apple style, light gradient burgundy, official AI icons, user selectable Smart Router (coding, writing, research, image, Bangla, default, plus backup AI), PIN lock, local storage, JSON backup.
+- `frontend/` reuses the exact MakkiDesk web UI: Apple style, navy and gold, official AI icons, user selectable Smart Router (coding, writing, research, image, Bangla, default, plus backup AI), PIN lock, local storage, JSON backup.
 - `frontend/desktop-bridge.js` routes account opens through Tauri when running as desktop, and does nothing in a browser.
 - `src-tauri/src/lib.rs` implements isolated sessions: `open_account` opens each AI account in its own webview window with its own `data_directory` at `sessions/<account-id>/` inside the app data folder. Cookies and logins never mix between accounts. `list_sessions` and `clear_session` manage those folders.
 - MakkiDesk never reads or stores an account password. You sign in on the provider page inside the isolated webview.

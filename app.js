@@ -17,14 +17,14 @@ const ICON_FILES = {
   Custom: "assets/icons/meta.svg"
 };
 const PROVIDERS = {
-  Muse:    { url: "https://muse.ai", tile: "#e75480", card: "#fdeef3", bar: "#e75480" },
+  Muse:    { url: "https://muse.ai", tile: "#dfa93e", card: "#eef3fa", bar: "#dfa93e" },
   ChatGPT:  { url: "https://chatgpt.com", tile: "#10a37f", card: "#e7f6ef", bar: "#159a6c" },
   Gemini:   { url: "https://gemini.google.com", tile: "#3b6fe0", card: "#e8effe", bar: "#3b6fe0" },
   Claude:   { url: "https://claude.ai", tile: "#d97757", card: "#fdeedd", bar: "#d97757" },
   DeepSeek: { url: "https://chat.deepseek.com", tile: "#4d6bfe", card: "#e9edff", bar: "#4d6bfe" },
   Grok:     { url: "https://grok.com", tile: "#22222a", card: "#ececf0", bar: "#33333d" },
   Perplexity:{ url: "https://www.perplexity.ai", tile: "#20808d", card: "#e2f2f3", bar: "#20808d" },
-  Custom:   { url: "", tile: "#6d0f2b", card: "#f9e8ee", bar: "#6d0f2b" }
+  Custom:   { url: "", tile: "#102a4c", card: "#e8eef7", bar: "#102a4c" }
 };
 const TASKS = [["coding","Coding"],["writing","Writing"],["research","Research"],["image","Image prompt"],["bangla","Bangla content"],["default","Default AI"]];
 
@@ -281,7 +281,7 @@ function renderSettings() {
     <div class="row"><button class="btn small" onclick="exportJson()">Export backup</button>
     <label class="btn small ghost" style="cursor:pointer">Import backup<input type="file" accept=".json" style="display:none" onchange="importJson(this)"></label>
     <button class="btn small danger" onclick="resetAll()">Reset all data</button></div>
-    <p class="note">Created by <a href="https://mdomarmakki.com" target="_blank" rel="noopener" style="color:var(--burgundy);font-weight:700">MD Omar Makki</a>, maintained by <a href="https://techmakki.com" target="_blank" rel="noopener" style="color:var(--burgundy);font-weight:700">Tech Makki</a>. Free and open source, AGPL-3.0. Landing page planned on omarmakki.com.</p></div></div>`;
+    <p class="note">Created by <a href="https://mdomarmakki.com" target="_blank" rel="noopener" style="color:var(--navy);font-weight:700">MD Omar Makki</a>, maintained by <a href="https://techmakki.com" target="_blank" rel="noopener" style="color:var(--navy);font-weight:700">Tech Makki</a>. Free and open source, AGPL-3.0. Landing page planned on omarmakki.com.</p></div></div>`;
 }
 window.savePin = async () => { const p = $("#setPin").value.trim(); if (p.length < 4) { toast("PIN kom pokkhe 4 digit hote hobe."); return; } db.pinHash = await hashPin(p); save(); go("settings"); toast("PIN lock saved."); };
 window.removePin = () => { db.pinHash = ""; save(); go("settings"); toast("PIN removed."); };
