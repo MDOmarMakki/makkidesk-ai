@@ -1,0 +1,1 @@
+{"dependencies":{"@tauri-apps/api":"^2"},"description":"MakkiDesk AI desktop app, Tauri 2 shell around the MakkiDesk web UI","devDependencies":{"@tauri-apps/cli":"^2"},"name":"makkidesk-ai-desktop","private":true,"scripts":{"build":"tauri build","dev":"tauri dev","tauri":"tauri"},"version":"0.3.0"}

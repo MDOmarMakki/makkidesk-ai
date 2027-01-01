@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MakkiDesk AI: Your AI office</title>
+<meta name="description" content="MakkiDesk AI: manage all your AI accounts in one calm desk. Free, local, private. Created by MD Omar Makki, maintained by Tech Makki.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/icon-32.png">
+<link rel="apple-touch-icon" href="assets/brand/icon-128.png">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="logo"><img class="logo-img" src="assets/brand/icon-128.png" alt="MakkiDesk AI icon"><div><b>MakkiDesk AI</b><span>Your AI office</span></div></div>
+    <nav class="nav" id="nav"></nav>
+    <div class="credit">Created by <a href="https://mdomarmakki.com" target="_blank" rel="noopener">MD Omar Makki</a><br>Maintained by <a href="https://techmakki.com" target="_blank" rel="noopener">Tech Makki</a></div>
+  </aside>
+  <main class="main">
+    <div class="topbar">
+      <div><h1 id="greeting">Good morning, Omar Makki</h1><p>All your AI accounts, one calm desk. Free and local on your PC.</p></div>
+      <div class="spacer"></div>
+      <input class="search" id="globalSearch" placeholder="Search accounts, prompts, projects...">
+      <button class="btn" id="newChatBtn">+ New Chat</button>
+    </div>
+    <section class="view" id="view-home"></section>
+    <section class="view" id="view-accounts"></section>
+    <section class="view" id="view-group"></section>
+    <section class="view" id="view-router"></section>
+    <section class="view" id="view-prompts"></section>
+    <section class="view" id="view-projects"></section>
+    <section class="view" id="view-team"></section>
+    <section class="view" id="view-compare"></section>
+    <section class="view" id="view-settings"></section>
+  </main>
+</div>
+<div class="modal-bg" id="modalBg"><div class="modal" id="modalBox"></div></div>
+<div class="lock" id="lockScreen"><div class="box">
+  <img src="assets/brand/icon-128.png" alt="MakkiDesk AI icon" style="display:block;margin:0 auto 14px;width:64px;height:64px;border-radius:16px">
+  <h2>MakkiDesk AI is locked</h2><p class="note">Enter your PIN to open your desk.</p>
+  <input id="pinInput" type="password" inputmode="numeric" maxlength="8" placeholder="PIN">
+  <button class="btn" id="unlockBtn" style="width:100%">Unlock</button>
+</div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+<script src="desktop-bridge.js"></script>
+</body>
+</html>
