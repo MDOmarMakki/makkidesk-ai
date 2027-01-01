@@ -52,9 +52,11 @@ More screenshots live in [`docs/screenshots`](docs/screenshots).
 | Platform | Status | How to get it |
 | --- | --- | --- |
 | Web (any modern browser) | ✅ Available now, v0.2.0 | [Download the zip from Releases](https://github.com/MDOmarMakki/makkidesk-ai/releases), unzip, open `index.html` |
+| Chrome extension | ✅ Available now, v0.1.0 | Load unpacked from the [`extension`](extension) folder, see [extension README](extension/README.md). Chrome Web Store later |
 | Windows desktop | 🛣️ Roadmap, Tauri app | Isolated session per account, system tray, real limit tracking |
 | macOS / Linux desktop | 🛣️ Roadmap, Tauri app | Same desktop build, planned after Windows |
-| Android | 💡 Under consideration | After the desktop app proves itself |
+| Android / iPhone PWA | ✅ Available now | Installable from the [`mobile`](mobile) folder, see [mobile README](mobile/README.md) |
+| Android native | 🛣️ Roadmap, Tauri app | Plan and config notes in [mobile/ANDROID.md](mobile/ANDROID.md), no APK yet |
 
 No install, no build step for the web version:
 

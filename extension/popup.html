@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>MakkiDesk AI</title><link rel="stylesheet" href="app.css"></head>
+<body class="popup">
+<header class="head"><img src="icons/icon-128.png" alt="MakkiDesk AI"><div><h1>MakkiDesk AI</h1><div class="sub">All your AI accounts, one calm desk.</div></div></header>
+<section class="card"><h2>Smart Router</h2>
+<textarea id="prompt" placeholder="Write your prompt... coding, writing, research, image, Bangla"></textarea>
+<div class="row"><select id="mode"><option value="auto">Auto route</option><option value="manual">Manual task</option></select>
+<select id="manualTask"><option value="coding">Coding</option><option value="writing">Writing</option><option value="research">Research</option><option value="image">Image prompt</option><option value="bangla">Bangla content</option><option value="default">Default AI</option></select>
+<button class="btn" id="routeBtn">Route</button></div>
+<div class="route" id="routes" style="margin-top:11px"></div></section>
+<section class="card"><h2>AI Accounts</h2><div class="grid" id="grid"></div>
+<div class="row"><button class="btn ghost" id="panelBtn" style="flex:1">Open Side Panel</button></div></section>
+<footer class="foot">Created by <a href="https://mdomarmakki.com" target="_blank">MD Omar Makki</a> · <a href="https://omarmakki.com" target="_blank">OmarMakki.Com</a><br>Maintained by <a href="https://techmakki.com" target="_blank">Tech Makki</a></footer>
+<div class="toast" id="toast"></div><script src="app.js"></script></body></html>
