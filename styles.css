@@ -114,3 +114,5 @@ body::before{content:"";position:fixed;inset:0;background:radial-gradient(700px 
 .mini{background:linear-gradient(140deg,#800020,#6d0f2b)}
 .modal{border-radius:24px}
 .lock{background:linear-gradient(150deg,#fff5f7,#f6d9e2)}
+
+.logo-img{width:44px;height:44px;border-radius:12px;box-shadow:0 6px 16px rgba(109,15,43,.3)}

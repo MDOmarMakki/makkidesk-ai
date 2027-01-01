@@ -2,6 +2,8 @@
 
 # MakkiDesk AI
 
+<p align="center"><img src="assets/brand/icon-128.png" alt="MakkiDesk AI icon" width="112" height="112"></p>
+
 ### All your AI accounts on one calm desk. You pick the right AI for every job.
 
 [![Latest release](https://img.shields.io/github/v/release/MDOmarMakki/makkidesk-ai?color=6d0f2b)](https://github.com/MDOmarMakki/makkidesk-ai/releases)
