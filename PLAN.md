@@ -67,7 +67,7 @@ Recommendation: original code, AGPL-3.0, credit line Created by MD Omar Makki, M
 - [ ] Name MakkiDesk AI final
 - [ ] Logo M mark, transparent background icon files
 - [ ] Credit in app sidebar, About, README, landing footer
-- [ ] GitHub repo github.com/MDOmarMakki, topics: ai, ai-tools, chatgpt, claude, gemini, desktop-app, tauri, bangladesh
+- [ ] GitHub repo github.com/MDOmarMakki, topics: ai, ai-tools, chatgpt, claude, gemini, desktop-app, tauri
 - [ ] Landing desk.omarmakki.com after approval, download button to GitHub Releases
 - [ ] Screenshots 1280x800 for README and landing
 - [ ] AGPL-3.0 LICENSE with copyright MD Omar Makki
